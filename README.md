@@ -1,0 +1,1 @@
+# snuggo-privacy
